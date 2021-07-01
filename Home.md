@@ -1,4 +1,4 @@
-
+![](https://github.com/Azzland/City-Latitude-positions-along-the-WA-coast/blob/main/1622202707865_Cities_Lat_WA.png)
 
 This is a map I created on QGIS. It compares the latitudinal locations for a selection of places in the Southern Hemisphere to positions on the Western Australian coast. 
 
